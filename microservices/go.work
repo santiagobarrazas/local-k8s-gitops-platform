@@ -1,0 +1,10 @@
+go 1.22
+
+use (
+	./agent-service
+	./auth-service
+	./mcp-server
+	./shared
+	./ticket-service
+	./user-service
+)
